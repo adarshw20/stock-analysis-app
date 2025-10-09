@@ -112,7 +112,76 @@ pnpm build
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+We welcome contributions from the community! Here's how you can help improve this project:
+
+### 🛠️ How to Contribute
+
+1. **Fork the Repository**
+   - Click the 'Fork' button at the top right of the repository page
+   - Clone your forked repository locally:
+     ```bash
+     git clone https://github.com/your-username/stock-analysis-app.git
+     cd stock-analysis-app
+     ```
+
+2. **Set Up Development Environment**
+   - Install dependencies:
+     ```bash
+     npm install
+     # or
+     pnpm install
+     ```
+   - Create a `.env.local` file with your API keys (see [Getting Started](#-getting-started))
+
+3. **Create a New Branch**
+   ```bash
+   git checkout -b feature/your-feature-name
+   # or
+   git checkout -b bugfix/description-of-fix
+   ```
+
+4. **Make Your Changes**
+   - Follow the existing code style and patterns
+   - Write clear, concise commit messages
+   - Add tests if applicable
+
+5. **Test Your Changes**
+   ```bash
+   npm test
+   # or
+   pnpm test
+   ```
+
+6. **Commit and Push**
+   ```bash
+   git add .
+   git commit -m "feat: add new feature"  # or "fix: fix bug", "docs: update documentation", etc.
+   git push origin your-branch-name
+   ```
+
+7. **Create a Pull Request**
+   - Go to the original repository
+   - Click 'New Pull Request'
+   - Select your branch
+   - Fill in the PR template with details about your changes
+   - Submit the PR and wait for review
+
+### 📋 Contribution Guidelines
+
+- Follow the [Conventional Commits](https://www.conventionalcommits.org/) specification for commit messages
+- Keep PRs focused on a single feature or bug fix
+- Update documentation when adding new features
+- Ensure all tests pass before submitting a PR
+- Be respectful and constructive in all communications
+
+### 🐛 Reporting Issues
+
+Found a bug or have a feature request? Please [open an issue](https://github.com/your-username/stock-analysis-app/issues) and include:
+- A clear description of the issue
+- Steps to reproduce (if applicable)
+- Expected vs actual behavior
+- Screenshots (if helpful)
+- Browser/OS version (if relevant)
 
 ## 📧 Contact
 
